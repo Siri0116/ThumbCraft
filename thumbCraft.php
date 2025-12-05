@@ -1,5 +1,5 @@
 <?php
-// ThumbCraft — Full page with card layout + HTML preview + modal gallery
+// Siri ThumbCraft
 
 function extractYoutubeID($url) {
     $url = trim($url);
@@ -295,3 +295,4 @@ Made with ♥ — ThumbCraft | Cards + Embed HTML
 </script>
 </body>
 </html>
+
